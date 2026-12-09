@@ -1,4 +1,4 @@
-# Software Engineer | Web Development
+# Software Engineer
 
 - 🎓 Bachelor's degree in Business Management
 - 🎓 Master's degree in Information Technologies
