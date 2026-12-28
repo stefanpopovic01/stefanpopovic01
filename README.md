@@ -5,7 +5,8 @@
 
 ## `> whoami`
 
-```bash
+
+```console
 stefan@github:~$ whoami
 Software Engineer
 
@@ -18,6 +19,7 @@ stefan@github:~$ cat education.txt
 
 stefan@github:~$ _
 ```
+
 
 ## `> ls tech-stack/`
 
