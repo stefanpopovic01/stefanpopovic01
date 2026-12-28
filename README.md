@@ -16,6 +16,9 @@ stefan@github:~$ cat education.txt
 [✓] Master's degree in Information Technologies
 [~] Bachelor's degree in Software Engineering
     └── In progress · Third year
+    
+stefan@github:~$ echo $EMAIL
+stefanpopovic0@protonmail.com
 
 stefan@github:~$ _
 ```
