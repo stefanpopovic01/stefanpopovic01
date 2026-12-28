@@ -1,5 +1,4 @@
 
-```bash
 stefan@github:~$ whoami
 Software Engineer
 
@@ -11,10 +10,10 @@ stefan@github:~$ cat education.txt
     └── In progress · Third year
 
 stefan@github:~$ ls tech-stack/
-```
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,react,express,mongodb,c,cpp,python,django,linux,git,postgresql,mysql&theme=dark&perline=12" alt="Tech Stack" />
-</p>
+Languages   : JavaScript, C, C++, Python
+Frameworks  : React, Express, Django
+Databases   : MongoDB, PostgreSQL, MySQL
+Tools       : Linux, Git
 
-`stefan@github:~$ _`
+stefan@github:~$ _
